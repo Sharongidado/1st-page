@@ -1,0 +1,35 @@
+
+:root {
+  /* Brand */
+  --primary: #6B2D5C;          /* mulberry: buttons, active links, Sign in */
+  --primary-hover: #55204A;    /* darker mulberry on hover */
+  --primary-soft: #F1E4EE;     /* pale mulberry tint: chips, selected states */
+  --accent: #D4856A;           /* copper rose: ratings, badges, Write link */
+  --accent-soft: #F8E6DE;      /* pale copper tint: tag backgrounds */
+
+  /* Backgrounds */
+  --bg: #F7F1EC;              /* oat: page background */
+  --surface: #FFFDFB;         /* navbar, cards, search bar */
+  --surface-alt: #EFE6DF;     /* hero banner, footer areas, skeleton loaders */
+
+  /* Text */
+  --text: #2A1A28;            /* headings and body */
+  --text-muted: #7A6674;      /* authors, captions, placeholders */
+  --text-on-primary: #FFFFFF; /* text on mulberry buttons */
+
+  /* Lines and shadows */
+  --border: #E9DDD6;
+  --shadow: rgba(42, 26, 40, 0.08);
+
+  /* Status */
+  --danger: #C8434B;          /* notification dot */
+  --success: #3E8E6A;         /* "Completed" tag */
+  --warning: #C99A2E;         /* "Ongoing" tag */
+  --lora: 'Lora', serif;
+  --inter: 'Inter', sans-serif
+}
+
+.foot {
+  background-color: var(--surface-alt);
+  height: 200px;
+}

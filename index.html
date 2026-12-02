@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-react-app</title>
+    <link rel="stylesheet" href="./src/nav.css">
+    <link rel="stylesheet" href="./src/footer.css">
+    <link rel="stylesheet" href="./src/genre.css">
+    <link rel="stylesheet" href="./src/featu.css">
+    <link rel="stylesheet" href="./src/grouping.css">
+    <link rel="stylesheet" href="./src/last-section.css">
+    <link rel="stylesheet" href="./src/first.css">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="./bootstrap.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  </head>
+  <nav class="navbar nav-expand-lg sticky-top">
+    <div class='container-fluid'></div>
+  </nav>
+  <body>
+    <div class="body">
+      <main class="containers">
+        <div id="carouselExampleRide" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="./src/assets/home.png" alt="" class="first-img">
+              <div class="card-in-banner">
+                <p class="p-in-card">Where Every Stories Feels Real</p>
+                <h1>Bigger Dreams</h1>
+                <h2>Bolder Stories</h2>
+                <p class="p-in-card">
+                Dive into a world of captivating novels, powerful characters,<br /> 
+                and unforgettable journeys. Whether you crave romances, <br />
+                fantasy, thrillers or something darker - you'll find it here.<br /> 
+                </p>
+                <button class="buttons" href="">Explore Novels &#8594;</button>
+                <p class="p-in-card">Be one of the readers who never stops exploring.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <div class="genre p-5">
+        <h3>Explore Genre</h3>
+        <p class="p-in-card p-2">Find Your Next Obsession</p>
+        <div class="row justify-content-center">
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+          <div class="col"></div>
+        </div>
+      </div>
+
+      <div class="featured p-5">
+        <h3>Featured Novels</h3>
+        <p class="p-in-card p-2">Handpicked stories you'll love</p>
+        <!-- <button class="btn d-flex">View all &#8594;</button> -->
+        <div class="feat">
+          <div class="col-md-2 fea"></div>
+          <div class="col-md-2 fea"></div>
+          <div class="col-md-2 fea"></div>
+          <div class="col-md-2 fea"></div>
+          <div class="col-md-2 fea"></div>
+          <div class="col-md-2 fea"></div>
+        </div>
+      </div>
+
+      <div class="grouping">
+        <div class="group">
+          <div class="col-md-5 gro">
+            <img src="" class="first-img" alt="">
+            <div class="text-in-banner">
+              <p class="p-in-card text-muted">WRITERS, YOUR TIME IS NOW</p>
+              <h1>Bring Your Stories <br />To Life</h1>
+              <p class="p-in-card">Share your imaginations with global audience.<br />
+              Write, publish, and connect with readers who <br />
+              love what you create.</p>
+              <button class="buttons" href="">Start Writing &#8594;</button><br />
+              <a class="p-in-card" href="">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="col-md-4 gro">
+            <h3>&rAarr; Trending Now</h3>
+            <p class="p-in-card">What every one is reading this week</p>
+            <div>
+              <ol>
+                <li>
+                  <div class="num-novel">
+                    <img src="" alt="" class="img-in-num">
+                    <div>
+                      <h4>The title</h4>
+                      <p>the genre</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="num-novel">
+                    <img src="" alt="" class="img-in-num">
+                    <div>
+                      <h4>The title</h4>
+                      <p>the genre</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="num-novel">
+                    <img src="" alt="" class="img-in-num">
+                    <div>
+                      <h4>The title</h4>
+                      <p>the genre</p>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="num-novel">
+                    <img src="" alt="" class="img-in-num">
+                    <div>
+                      <h4>The title</h4>
+                      <p>the genre</p>
+                    </div>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="col-md-3 gro"></div>
+        </div>
+      </div>
+
+      <div class="last-section p-5">
+        <h3>Latest Realeases</h3>
+        <p class="p-in-card p-2">Fresh stories just for you</p>
+        <div class="l-section">
+          <div class="cols"></div>
+          <div class="cols"></div>
+          <div class="cols"></div>
+          <div class="cols"></div>
+          <div class="cols"></div>
+          <div class="cols"></div>
+        </div>
+      </div>
+
+      <footer class="foot">
+
+      </footer>
+    </div>
+
+    <div id="root"></div>
+    <script src="https://jsdelivr.net"></script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
